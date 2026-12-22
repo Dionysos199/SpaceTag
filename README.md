@@ -1,6 +1,6 @@
 # SpaceTag
 
-**Send someone a 3D gift, and it appears in their real room.**
+**Send someone a 3D gift that appears in their real room. Mixed reality, Meta Quest, Firebase.**
 
 Instead of a message on a flat screen, the space around the other person becomes the message. You choose a friend, a gift and a place, such as their couch or their table. When they put on their headset, the gift is there.
 
