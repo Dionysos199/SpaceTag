@@ -1,14 +1,16 @@
 # SpaceTag
 
-**Send someone a 3D gift that appears in their real room. Mixed reality, Meta Quest, Firebase.**
+**Spatial messaging, where the place is part of the message.** Mixed reality, Meta Quest, Firebase.
 
-Instead of a message on a flat screen, the space around the other person becomes the message. You choose a friend, a gift and a place, such as their couch or their table. When they put on their headset, the gift is there.
+You leave something in a friend's room. They put on their headset and find it there.
+
+We imagine that in the future, messages will be spatial and related to the place where they appear. A vase on the kitchen table says something different from a vase beside the bed. Some messages sit on a piece of furniture you choose. Others take over the whole room.
 
 | A visitor who asks if you need a hug | A bird in the living room |
 |---|---|
 | [![Watch the fox video](https://i.ytimg.com/vi/nvmsnJ0o4dY/hq1.jpg)](https://www.youtube.com/watch?v=nvmsnJ0o4dY) | [![Watch the bird video](https://i.ytimg.com/vi/mJ5Gl99RLKU/hqdefault.jpg)](https://www.youtube.com/watch?v=mJ5Gl99RLKU) |
 
-*Click to watch the videos.*
+*Click to watch the videos. Both scenes were created by Khushi Yadav.*
 
 ## Messages you can send
 
@@ -47,9 +49,16 @@ Unity 6 (6000.0.51f1), Meta XR SDK 72 and a Meta Quest headset with a scanned ro
 
 ## Team
 
-Made in summer 2025 by [Imad El Khechen](https://github.com/Dionysos199), Felix Jarquin, Khushi Yadav and [apanchal001](https://github.com/apanchal001).
+Made in summer 2025.
 
-I worked mainly on the messaging: users, sending and receiving through Firebase, the menus, and placing gifts on real surfaces.
+| Who | What |
+|---|---|
+| [Imad El Khechen](https://github.com/Dionysos199) | Project management, networking and Firebase, UX and UI concept, placing gifts on real surfaces |
+| Khushi Yadav | Night and bird scenes, UI, text to 3D |
+| Felix Jarquin | Mother's Day theme: flower message generator and vase |
+| [Aayushi P.](https://github.com/apanchal001) | Birthday theme, UI |
+
+G K Prudhvi R. was part of the team in the early phase.
 
 ## Status
 
@@ -58,3 +67,5 @@ A prototype.
 ## Credits
 
 Built on [QuestCameraKit](https://github.com/xrdevrob/QuestCameraKit) by Roberto Coviello (MIT).
+
+Bird model by [Rukh3D](https://sketchfab.com/3d-models/bird-flying-animation-c221ef6d36024feab16f4f43f4974bbb) on Sketchfab.
